@@ -12,6 +12,11 @@
 | **5. Optional upgrades** | Plug in a pretrained emotion transformer and/or a fine-tuned DistilBERT. The app auto-detects them. | `optional_part5/` |
 
 
+## Live website
+**[SarcasmSense AI](https://sarcasam-sense.onrender.com/)**
+
+The site runs on a free server, so it may take about a minute to open the first time.
+
 
 ## Results 
 
