@@ -18,8 +18,8 @@
 | Setup | Accuracy |
 |---|---|
 | Text model only | about 62% |
-| + emotion and mismatch signals | about 83% |
-| + similar-example retrieval | about 83% |
+| emotion and mismatch signals | about 83% |
+| similar-example retrieval | about 83% |
 
 * The jump from 62% to 83% is the project's main result: **adding emotion/mismatch signals helps a lot**.
 * Retrieval adds **nothing measurable on 160 examples**, because there is too little data to retrieve from.
